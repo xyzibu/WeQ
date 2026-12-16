@@ -58,6 +58,19 @@
     ],
     "macos-arm64": [
       {
+        "version": "7.0.6",
+        "verifiedAt": "2026-12-16T23:03:16.319Z",
+        "sign": {
+          "ok": true,
+          "signCoreRva": 45903120,
+          "vmRva": 46230504,
+          "vmKind": "macos-vm-dispatcher",
+          "pathUsed": "vm",
+          "signLength": 28,
+          "sampleSign": "88CC28290A5DF30862C1EDEB88F81D4D31749F7F2CD6D62D0514B73D"
+        }
+      },
+      {
         "version": "7.0.5",
         "verifiedAt": "2026-12-03T19:55:52.346Z",
         "sign": {
@@ -85,6 +98,19 @@
       }
     ],
     "macos-x64": [
+      {
+        "version": "7.0.6",
+        "verifiedAt": "2026-12-16T23:03:16.319Z",
+        "sign": {
+          "ok": true,
+          "signCoreRva": 51322631,
+          "vmRva": 51628985,
+          "vmKind": "macos-vm-dispatcher",
+          "pathUsed": "vm",
+          "signLength": 28,
+          "sampleSign": "44E6CF99F4CB14AE45AB5D9F4470A1AD04F89BFCCBE51E3B30BC95B5"
+        }
+      },
       {
         "version": "7.0.5",
         "verifiedAt": "2026-12-03T19:55:52.346Z",
@@ -141,18 +167,5 @@
       }
     ]
   },
-  "pending": [
-    {
-      "platform": "macos-x64",
-      "version": "7.0.6",
-      "url": "https://qqdl.gtimg.cn/qqfile/QQNTV2/9.9.38/release/0c113845/QQ_7.0.6_261216_01.dmg",
-      "discoveredAt": "2026-12-16T22:59:28Z"
-    },
-    {
-      "platform": "macos-arm64",
-      "version": "7.0.6",
-      "url": "https://qqdl.gtimg.cn/qqfile/QQNTV2/9.9.38/release/0c113845/QQ_7.0.6_261216_01.dmg",
-      "discoveredAt": "2026-12-16T22:59:28Z"
-    }
-  ]
+  "pending": []
 }
